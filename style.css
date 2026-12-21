@@ -1,0 +1,142 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    word-break: keep-all;
+}
+
+body {
+    background-color: #171717;
+    padding: 12px;
+    font-family: Arial, sans-serif;
+    color: #F5F5F5;
+    overflow-x: hidden;
+}
+
+h1 {
+    display: none;
+}
+
+section p {
+    display: none;
+}
+
+ol {
+    width: 100%;
+    min-height: 95vh;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 0;
+    padding: 5px 0;
+}
+
+li {
+    list-style: none;
+    flex: 1;
+    min-width: 0;
+    height: 35vh;
+    writing-mode: vertical-rl;
+    text-orientation: upright;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.35vw;
+    font-weight: bold;
+    color: #AFAFAF;
+    letter-spacing: -1px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+li:nth-child(8n+1) {
+    height: 20vh;
+}
+
+li:nth-child(8n+2) {
+    height: 38vh;
+}
+
+li:nth-child(8n+3) {
+    height: 55vh;
+}
+
+li:nth-child(8n+4) {
+    height: 75vh;
+}
+
+li:nth-child(8n+5) {
+    height: 60vh;
+}
+
+li:nth-child(8n+6) {
+    height: 42vh;
+}
+
+li:nth-child(8n+7) {
+    height: 25vh;
+}
+
+li:nth-child(8n+8) {
+    height: 15vh;
+}
+
+li:nth-child(7n) {
+    font-size: 0.6vw;
+}
+
+li:nth-child(13n) {
+    font-size: 0.7vw;
+}
+
+li:hover {
+    color: #FFFFFF;
+    font-size: 0.9vw;
+    transform: scale(1.15);
+    z-index: 2;
+}
+
+li {
+    animation: wave 1.5s ease-in-out infinite alternate;
+}
+
+
+@media screen and (min-width: 900px) and (max-width: 1200px) {
+    ol { flex-wrap: wrap; justify-content: flex-start; }
+    li { flex: 0 0 calc(100% / 82); }
+  
+    li:nth-child(8n+1) { height: 10vh; }
+    li:nth-child(8n+2) { height: 19vh; }
+    li:nth-child(8n+3) { height: 27vh; }
+    li:nth-child(8n+4) { height: 37vh; }
+    li:nth-child(8n+5) { height: 30vh; }
+    li:nth-child(8n+6) { height: 21vh; }
+    li:nth-child(8n+7) { height: 12vh; }
+    li:nth-child(8n+8) { height: 7vh; }
+  
+    li { font-size: 0.7vw; }
+    li:nth-child(7n) { font-size: 1vw; }
+    li:nth-child(13n) { font-size: 1vw; }
+    li:hover { font-size: 1.8vw; }
+  }
+  
+  @media screen and (max-width: 900px) {
+    ol { flex-wrap: wrap; justify-content: flex-start; }
+    li { flex: 0 0 calc(100% / 55); }
+  
+    li:nth-child(8n+1) { height: 7vh; }
+    li:nth-child(8n+2) { height: 13vh; }
+    li:nth-child(8n+3) { height: 18vh; }
+    li:nth-child(8n+4) { height: 25vh; }
+    li:nth-child(8n+5) { height: 20vh; }
+    li:nth-child(8n+6) { height: 14vh; }
+    li:nth-child(8n+7) { height: 8vh; }
+    li:nth-child(8n+8) { height: 5vh; }
+  
+    li { font-size: 1vw; }
+    li:nth-child(7n) { font-size: 2vw; }
+    li:nth-child(13n) { font-size: 2vw; }
+    li:hover { font-size: 2.7vw; }
+  }
